@@ -24,7 +24,7 @@
 7. Restart the app after changing `.env`.
 
 ## API providers
-- Search: Brave Search API (`BRAVE_SEARCH_API_KEY`). Obtain a key from https://brave.com/search/api/
+- Search: Tavily API (`Tavily_API_KEY`). Obtain a key from https://app.tavily.com/home
 - Email verification: Hunter API (`HUNTER_API_KEY`). See https://hunter.io/api
 - Local AI: install Ollama from https://ollama.com/download/windows then run `ollama pull qwen3:1.7b`.
 
