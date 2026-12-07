@@ -19,7 +19,7 @@
 2. Extract this folder.
 3. Run `run_windows.bat`.
 4. Open http://127.0.0.1:5000 and create an account.
-5. For web discovery, edit `.env` and add your Brave Search API key.
+5. For web discovery, edit `.env` and add your Tavily Search API key.
 6. For mailbox verification, add your Hunter API key.
 7. Restart the app after changing `.env`.
 
