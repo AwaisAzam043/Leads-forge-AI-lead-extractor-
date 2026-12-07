@@ -1,10 +1,10 @@
-LeadForge Pro – B2B Lead Generation & Verification Platform
+# LeadForge Pro – B2B Lead Generation & Verification Platform
 
 LeadForge Pro is a Python-based B2B lead generation and verification application designed to help businesses discover potential customers, identify key decision-makers, extract contact information, and evaluate lead quality through an automated workflow.
 
 The platform combines web search APIs, contact discovery services, website data extraction, and Python-based data processing to simplify the process of building accurate and organized B2B prospect lists.
 
-Key Features
+# Key Features
 
 1. Automated Company Discovery
 
@@ -76,7 +76,7 @@ Centralized dashboard.
 
 Lead discovery and verification workflow management.
 
-Technology Stack
+# Technology Stack
 
 Backend: Python, Flask
 
@@ -98,7 +98,7 @@ Local AI (Optional): Ollama and Qwen
 
 Export: Excel / OpenPyXL
 
-Project Objective
+# Project Objective
 
 The primary objective of LeadForge Pro is to reduce the manual effort involved in B2B prospecting by providing an integrated platform for company discovery, decision-maker identification, contact extraction, data validation, lead qualification, and export.
 
